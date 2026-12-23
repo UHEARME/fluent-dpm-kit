@@ -23,7 +23,7 @@ def main(argv: list[str] | None = None) -> None:
     sub = parser.add_subparsers(dest="cmd", required=True)
 
     # lint-udf
-    p_lint = sub.add_parser("lint-udf", help="Static-audit Fluent C UDFs for two-phase DPM, MPI, and Linux udf_names.c traps")
+    p_lint = sub.add_parser("lint-udf", help="Run static compliance checks on Fluent two-phase C UDFs prior to compilation")
     p_lint.add_argument("files", nargs="+", type=Path, help="One or more .c UDF files")
 
     # audit-h5

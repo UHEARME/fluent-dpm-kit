@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "fluent-dpm-kit"
 version = "1.0.0"
-description = "Production-grade Ansys Fluent Euler-Lagrange (Droplet-Gas Two-Phase) CFD Toolkit — C UDF static linter, offline CFF .dat.h5 parcel & conservation auditor, anti-false-convergence step gates, and cross-version PyFluent compatibility helpers."
+description = "Ansys Fluent Euler-Lagrange (droplet-gas two-phase DPM) workflow toolkit: parametric mesh generation, C UDF templates, cross-version PyFluent utilities, offline CFF .dat.h5 analysis, and integrated conservation verification."
 readme = "README.md"
 license = {text = "MIT"}
 requires-python = ">=3.10"
